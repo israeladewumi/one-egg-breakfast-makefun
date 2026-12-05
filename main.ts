@@ -2,9 +2,9 @@ import { writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
 // One legendary breakfast from a single egg: the egg is whisked through a
-// spicy tomato-pepper stew (Nigerian egg sauce) spooned over fried yam
-// wedges, so one egg feeds the whole plate. The photograph is embedded
-// below as base64 chunks and decoded at run time.
+// spicy tomato-pepper stew (Nigerian egg sauce) spooned over golden fried
+// yam wedges, so one egg feeds the whole plate. The 1024x1024 photograph
+// is embedded below as base64 chunks and decoded at run time.
 const imageChunks: string[] = [
   "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQDAwMEBAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcY",
   "GRkZDxIbHRsYHRYYGRj/2wBDAQQEBAYFBgsGBgsYEA0QGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgY",
