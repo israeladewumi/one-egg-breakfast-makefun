@@ -3943,6 +3943,7 @@ const imageChunks: string[] = [
   "nVVCn5fyoXV4wPuGj3+wlyIBDdg/K2KBFcOx3ymnDVUbIVKja9XJPQmptLqiuaC6k32U7eZGzUf2InGWPPrQt+nIJFON+uOlO0g5",
   "ovdkvlItuERjv96iNu4X7wqJtQXf0pTqCHI2n8KajJC5ojWgYtyeakW3wMFvyqFrsE8DAp4vEA+7TtISlFH/2Q==",
 ];
+// Decode the embedded photograph (JPEG bytes, within the size gate).
 const image = Buffer.from(imageChunks.join(""), "base64");
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
